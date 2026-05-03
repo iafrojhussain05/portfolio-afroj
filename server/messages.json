@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1777692467161,
+    "name": "John Doe",
+    "email": "john@example.com",
+    "message": "Hello from test!",
+    "timestamp": "2026-05-02T03:27:47.161Z"
+  },
+  {
+    "id": 1777692538195,
+    "name": "Afroj Hussain",
+    "email": "afrojhussain59@gmail.com",
+    "message": "hello",
+    "timestamp": "2026-05-02T03:28:58.195Z"
+  },
+  {
+    "id": 1777692669010,
+    "name": "aj",
+    "email": "hussainafroj@gmail.com",
+    "message": "kya haal hai bhai\n",
+    "timestamp": "2026-05-02T03:31:09.010Z"
+  },
+  {
+    "id": 1777692874620,
+    "name": "Test User",
+    "email": "test@example.com",
+    "message": "Testing WhatsApp notification!",
+    "timestamp": "2026-05-02T03:34:34.620Z"
+  }
+]
